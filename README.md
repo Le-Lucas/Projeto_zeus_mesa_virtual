@@ -213,3 +213,25 @@ primeira cena jogável.
 - **Heartbeat de presença**: jogador online avisa o mestre a cada poucos
   segundos e o mestre devolve a lista completa, então todas as telas
   convergem para quem está de fato na sala.
+
+## Atualização — assets de cenário e imagem personalizada (20/12/2026)
+
+- **Biblioteca de assets do mestre** (aba Cena): itens, objetos de
+  cenário, perigos e marcadores no tema Zeus — porta blindada, caixa,
+  tanque de imersão, terminal, barreira, mesa, maca, veículo, câmera
+  Argus, gerador, kit médico, soro, arma, munição, chave, documento,
+  HDs, mochila, ração, perigo, fogo, tóxico, alarme, objetivo e
+  marcador, com filtro por categoria.
+- Arraste o asset da biblioteca para o mapa ou toque para colocar no
+  centro. Na mesa, o mestre arrasta para mover e usa os controles da
+  aba Cena para **redimensionar, girar, esconder dos jogadores, trazer
+  para frente/enviar para trás, duplicar e remover**. Assets ficam na
+  camada de cenário, **abaixo dos tokens**, sincronizam para todos e
+  **jogador não move asset do mestre** (nem por mensagem forjada: o
+  mestre hospedeiro ignora assets vindos de jogador).
+- **Imagem personalizada do jogador**: na ficha do próprio personagem,
+  **📷 Escolher imagem** pega foto/imagem do aparelho, recorta o centro
+  em círculo, comprime para no máximo 256×256 (arquivo original até
+  15 MB) e sincroniza para toda a mesa. O jogador só troca a imagem do
+  token dele; o mestre pode trocar/remover a de qualquer token.
+  Remover volta ao retrato pronto, quando houver.
