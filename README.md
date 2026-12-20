@@ -269,3 +269,27 @@ Auditoria aplicada sem mudar o jeito de jogar:
   estiver offline ou a sala destrancada — tranque a sala com a mesa
   completa. Fichas de tokens visíveis são legíveis pelos jogadores
   (somente leitura), então segredo vai nas anotações do mestre.
+
+## Criação Storyteller e rolagem flutuante (20/12/2026)
+
+- Personagem novo de jogador nasce em **criação guiada**, com a
+  pontuação básica definida e contadores na ficha: **atributos 7/5/3**
+  por prioridade Físicos/Sociais/Mentais, **habilidades 13/9/5** por
+  Ação/Social/Técnica e **virtudes 7** (Consciência, Autocontrole e
+  Coragem). Atributos e virtudes começam em 1; na criação, atributo e
+  virtude vão até 5 e habilidade até 3.
+- O botão **+** trava no limite de cada grupo. **Finalizar criação** só
+  libera com todos os pontos distribuídos exatamente; depois disso os
+  pontos ficam travados para o jogador. Vontade máxima inicial é a
+  Coragem e a vitalidade máxima inicial é 7.
+- O mestre pode **reabrir a criação**, **reiniciar os pontos**,
+  conceder **pontos extras** de atributos/habilidades/virtudes ou
+  liberar **edição livre** de uma ficha. Jogador não consegue se liberar
+  nem injetar pontos por mensagem forjada: o mestre hospedeiro confere
+  orçamento, tetos e estado da criação antes de aceitar a ficha.
+- Fichas prontas/antigas entram como já finalizadas, sem perder pontos.
+- **Rolagem pública**: resultado aparece para toda a mesa no registro,
+  nos dados e como flutuante sobre o token — por exemplo **6S** para
+  seis sucessos, **FALHA** ou **💀 FALHA CRÍTICA**. A rolagem secreta
+  continua só para o mestre: sem flutuante público e sem registro
+  público.
