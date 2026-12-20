@@ -235,3 +235,15 @@ primeira cena jogável.
   15 MB) e sincroniza para toda a mesa. O jogador só troca a imagem do
   token dele; o mestre pode trocar/remover a de qualquer token.
   Remover volta ao retrato pronto, quando houver.
+
+## Atualização — assets ilustrados (20/12/2026)
+
+- Os ícones da biblioteca foram trocados por **arte ilustrada vista de
+  cima** no vermelho/preto do Zeus, nos 27 assets (cenário, itens e
+  perigos/marcadores), embutida no próprio `index.html` — continua
+  funcionando local, sem pasta de imagens, e legível no celular.
+- Nada mudou no uso: arrastar da biblioteca ou tocar para colocar no
+  centro, mover na mesa, redimensionar, girar, esconder dos jogadores,
+  trazer para frente/enviar para trás, duplicar e remover, sempre na
+  camada **abaixo dos tokens** e só o mestre move. Assets já colocados
+  em salas salvas ganham a arte nova automaticamente.
