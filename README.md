@@ -1,0 +1,173 @@
+# Projeto Zeus — Mesa Virtual (MVP)
+
+Mesa virtual enxuta do universo Zeus, sistema Storyteller, identidade
+vermelho/preto do Terminal da Cúpula. Protótipo para teste e veredito
+de Leandro, agora com sala online entre aparelhos.
+
+> Correção de 20/12/2026: o botão CRIAR SALA NOVA criava a sala, mas a
+> tela de entrada não saía da frente (o CSS anulava o `hidden`). Corrigido
+> e testado nos fluxos criar como Mestre e entrar por código como Jogador.
+> Use este zip novo, não o anterior.
+>
+> Atualização de 20/12/2026: aba **👑 Mestre** com anotações só do
+> mestre (notas da cena e por token, dano/cura e uso de equipamento
+> registrados com quem/quando, linha do tempo automática de rolagens e
+> iniciativa, editável e exportável). Correção: trocar de token limpa
+> o atributo/habilidade marcados na ficha anterior.
+>
+> Correção de 20/12/2026 (celular): retratos dos tokens e mapas agora
+> estão embutidos no próprio `index.html`, então abrir só esse arquivo
+> no celular não quebra as imagens; salas antigas com caminhos
+> `assets/...` são migradas automaticamente. Barra de ferramentas sem
+> cortar “Desenhar”/“Revelar” e caixa de ajuda acima dos botões de zoom,
+> sem sobreposição.
+
+## Como testar
+
+1. **Mestre:** abra a página da mesa, digite seu nome, deixe **Sala
+   online** marcada, escolha **Mestre** e toque **CRIAR SALA NOVA**.
+   A cena abre pronta na Baixa Luz com Glorya, Adão e um Drone Argus.
+   Mantenha essa tela aberta: ela hospeda a sala.
+2. Toque **Copiar link** e mande o link para o jogador (ou passe o
+   código de 8 caracteres da sala).
+3. **Jogador, em outro aparelho:** abra o link, digite o nome do
+   personagem, deixe **Sala online** marcada, escolha **Jogador** e
+   toque **ENTRAR NA SALA**. O código já vem preenchido pelo link.
+4. No topo, o mestre vê “online · aguardando jogador” e depois
+   “online · 1 jogador”; o jogador vê “online · conectado ao mestre”.
+   Mover token, rolar dado, névoa, desenho e passar turno sincronizam.
+5. Sem internet ou com **Sala online** desmarcada, o arquivo local
+   continua funcionando sozinho/entre abas e salvo no navegador.
+
+## O que já funciona
+
+- Sala por código/link (`#sala/CODIGO`), sem cadastro; papéis mestre/jogador;
+  mestre pode trancar a sala.
+- Mapa com grade opcional (tamanho ajustável), encaixe na grade, zoom
+  (pinça, roda e botões) e arrastar o fundo. Mapas prontos: Baixa Luz,
+  Alta Cúpula e Setor 7/Biolab, ou imagem própria do mestre.
+- Tokens arrastáveis com mouse e toque, retrato, nome e barra de
+  vitalidade; token escondido do jogador (só mestre vê, semitransparente).
+- Personagens prontos com artes do TCG: Adão, Glorya, Dra. Moryah,
+  Alice Moor (fachada ONG), Major Voss, Branko, Batedor da Resistência
+  e Drone Argus. Token novo em branco também.
+- Ficha Zeus clicável: 9 atributos, 18 habilidades, vitalidade, vontade
+  e notas. Toque num atributo + habilidade e role a parada direto da ficha.
+  Exportar ficha em JSON.
+- Dados Storyteller configuráveis pelo mestre: parada de d10, dificuldade
+  (padrão 6), 1 cancela sucesso, 10 explode, falha crítica — tudo ligável
+  e salvo na sala. Rolagem secreta, repetir última e rolar com +1 dado.
+  Todo resultado entra no registro da sala.
+- Iniciativa: montar dos tokens (1d10 + Prontidão), ordem, turno destacado
+  no token, próximo turno.
+- Ferramentas de cena: desenho sobre o mapa, régua em casas/metros,
+  névoa por retângulos (cobrir/revelar, só mestre) e ping.
+- Registro da sala com rolagens, entradas e mensagens rápidas.
+- Anotações do mestre (aba 👑 Mestre, só para o mestre): notas livres
+  da cena e de cada token, botões de dano/cura e registro de uso de
+  equipamento/item no token selecionado, linha do tempo automática
+  (dano, cura, equipamento, rolagens, iniciativa e turnos, com quem e
+  quando), filtro por tipo, editar/apagar registros e exportar tudo em
+  texto. Fica salvo na sala; jogador não vê a aba nem recebe as
+  anotações ao exportar o estado.
+- Exportar/importar o estado inteiro da sala em JSON.
+- PC e celular (retrato e paisagem); painel lateral vira gaveta no celular.
+
+## Limite honesto desta versão
+
+A sala online usa PeerJS/WebRTC: o navegador do mestre hospeda a sala
+e os jogadores conectam direto nele, sem conta e sem custo. Por isso a
+tela do mestre precisa ficar aberta; se ele fechar, os jogadores ficam
+“procurando o mestre” até ele voltar para a mesma sala. Algumas redes
+muito fechadas podem impedir a conexão direta (não há servidor TURN
+pago nesta versão); nesse caso, testar no mesmo Wi-Fi costuma resolver.
+Anotações do mestre e tokens escondidos não são enviados aos jogadores.
+O estado também persiste no navegador do mestre (localStorage).
+
+## Decisões que seguem com Leandro
+
+Nome definitivo da mesa, regra de dados padrão da casa dele, campos
+finais da ficha do sistema próprio, personagens prontos da estreia e
+primeira cena jogável.
+
+## Atualização — voltar ao tabuleiro e som (20/12/2026)
+
+- **← Voltar ao tabuleiro**: botão grande e sempre visível no topo do
+  painel (ficha, dados, iniciativa, registro e mestre). Volta para a
+  aba Cena e, no celular, fecha a gaveta do painel — sem perder o token
+  selecionado, a parada montada nem o estado da sala. O **✕** ao lado
+  fecha o painel no celular; no PC volta para a Cena. A tecla **Esc**
+  também volta. O ☰ Painel reabre onde você estava.
+- **Sistema de som local**: botão **🔇 Som** no topo e controles na aba
+  Cena (ligar/desligar neste aparelho, volume, mudo, ambiente e efeitos
+  separados). Nada toca sozinho ao abrir: cada pessoa liga no seu
+  aparelho. O som é gerado no navegador (WebAudio), sem arquivos e sem
+  internet.
+  - Ambiente por mapa/cena: Baixa Luz (chuva e rua), Alta Cúpula
+    (salão e máquinas) e Setor 7 (laboratório e tanques). O mestre pode
+    fixar o clima na aba Cena; trocar de mapa troca o ambiente.
+  - Efeitos: dados rolando e resultado (sucesso/falha/falha crítica),
+    ping, dano, cura, uso de equipamento, iniciativa e próximo turno.
+    Nas abas sincronizadas do mesmo aparelho o efeito também toca na
+    outra tela — menos a rolagem secreta, que fica só na tela do mestre.
+  - Volume, mudo e preferências ficam salvos neste aparelho.
+
+## Atualização — voltar, grade, iniciativa visual e fundos (20/12/2026)
+
+- **Voltar de verdade**: da ficha do personagem, o botão grande
+  **← Voltar ao menu Cena / cenário** (dentro da própria ficha) e o
+  **← Menu Cena** no topo do painel levam ao menu que altera cenário,
+  mapa, grade e personagens prontos — no celular o painel **continua
+  aberto mostrando esse menu** (antes ele fechava e parecia travado).
+  O botão **Tabuleiro** (ou ✕) fecha o painel para ver só o mapa.
+- **Grade visível**: linhas brancas grossas (3px) com contorno vermelho,
+  porque a linha fina sumia quando o mapa encolhia no celular. O botão
+  Grade fica marcado quando ligada e a caixa Grade da aba Cena acompanha.
+- **Iniciativa visual**: número da ordem sobre cada token e barra de
+  iniciativa no topo do tabuleiro. **Dourado pulsante = age agora**,
+  **ciano = próximo**, **verde = já agiu**, cinza = aguarda. Passar o
+  turno (botão na barra ou na aba Iniciativa) muda as cores na hora e
+  sincroniza nas abas. A aba Iniciativa também mostra número e estado.
+- **Fundos/backgrounds**: um fundo fica **ativo por vez** no tabuleiro,
+  mas agora a sala **guarda vários fundos** na aba Cena (os 3 prontos +
+  imagens próprias enviadas, comprimidas para caber). Trocar de fundo é
+  um toque e não perde tokens, névoa nem desenhos. Cenas completas
+  separadas (cada uma com seus tokens/névoa) são o próximo passo se
+  Leandro quiser.
+
+## Atualização — turnos do mestre e do jogador (20/12/2026)
+
+- **Mestre indica a iniciativa ao sistema**: rola dos tokens ou adiciona
+  nomes, edita valor e jogador dono em cada linha, sobe/desce na ordem,
+  ordena por valor e marca quem age agora.
+- **Combate com estado próprio**: iniciar, passar turno, voltar turno e
+  encerrar. O sistema sabe quem age agora, quem é o próximo e quem já
+  agiu; ao fechar o ciclo, a rodada avança sozinha. Cores nos tokens e
+  na barra: dourado age agora, ciano próximo, verde já agiu.
+- **Visão do jogador diferente da do mestre**: no painel lateral do
+  jogador aparece o bloco do turno com “SUA VEZ” ou quem está agindo,
+  o próximo da ordem, a escolha do próprio personagem e o botão
+  **Passar meu turno**, habilitado só quando é a vez dele. Fora da vez,
+  o botão fica desabilitado (“Aguardando minha vez”). O mestre sempre
+  pode passar ou voltar o turno.
+- Para o sistema reconhecer o jogador, ele entra com o nome do
+  personagem, escolhe “Meu personagem” no painel, ou o mestre escreve o
+  nome do jogador dono na linha da iniciativa.
+- Passagens de turno sincronizam entre as abas, entram no registro da
+  sala e nas anotações do mestre, e o som de turno continua tocando.
+
+## Atualização — sala online entre aparelhos (20/12/2026)
+
+- **Mestre hospeda, jogador entra pelo link/código**: PeerJS/WebRTC
+  embutido no arquivo, sem cadastro e sem custo. Funciona abrindo a
+  página hospedada ou o `index.html` local nos dois aparelhos, desde
+  que haja internet para os navegadores se encontrarem.
+- O mestre é a autoridade da sala: recebe as ações dos jogadores,
+  guarda anotações e tokens escondidos só na tela dele e devolve o
+  estado público atualizado para todos.
+- Jogador que entra com estado velho salvo não sobrescreve a sala:
+  primeiro recebe o estado atual do mestre.
+- Status no topo mostra aguardando jogador, conectado ao mestre ou
+  procurando o mestre, com reconexão automática do jogador.
+- Código de sala novo tem 8 caracteres. Sala trancada recusa jogador
+  online. Desmarcar **Sala online** volta ao modo local/abas.
