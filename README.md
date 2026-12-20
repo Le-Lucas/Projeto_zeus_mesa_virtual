@@ -171,3 +171,28 @@ primeira cena jogável.
   procurando o mestre, com reconexão automática do jogador.
 - Código de sala novo tem 8 caracteres. Sala trancada recusa jogador
   online. Desmarcar **Sala online** volta ao modo local/abas.
+
+## Atualização — token ao entrar, permissões e presença (20/12/2026)
+
+- **Jogador entra, token aparece**: ao entrar com o nome do personagem,
+  o token dele é colocado na mesa automaticamente e ligado ao jogador.
+  Se já existir um token com aquele nome/dono (ex.: Glorya na cena
+  inicial), ele **assume o existente, sem duplicar**. Nome de
+  personagem pronto (Adão, Glorya, Moryah, Alice, Branko…) entra com
+  retrato e ficha do pronto; nome novo entra com token e ficha em branco.
+- **Permissões de verdade**: o **mestre move e edita qualquer peça**;
+  o **jogador só move o token dele** (marcado 🎭) e só edita a ficha
+  dele. NPC e token de outro jogador aparecem com 🔒 para o jogador:
+  ele pode tocar para ver a ficha (somente leitura), mas não arrasta,
+  não edita, não rola por eles e não remove. A trava vale também no
+  mestre que hospeda a sala: movimento/ficha vindos de um jogador só
+  são aceitos no token dele — mapa, névoa, grade, dados, iniciativa e
+  tokens alheios não mudam por mensagem de jogador.
+- O mestre pode entregar um token a um jogador no campo **Jogador dono**
+  da ficha (ou na linha da iniciativa). O jogador também pode assumir
+  um token livre que não seja NPC pelo seletor “Meu personagem”.
+- **Rodapé de presença**: embaixo da mesa, quantas pessoas estão
+  online e quem são, com papel (👑 mestre / 🎭 jogador) e “você”.
+- **Notificação de entrada/saída**: aviso visual na tela e som discreto
+  (se o som estiver ligado no aparelho) quando um novo membro entra
+  ou sai. Reconexão automática rápida não gera aviso repetido.
