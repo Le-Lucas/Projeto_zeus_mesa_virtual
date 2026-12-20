@@ -196,3 +196,20 @@ primeira cena jogável.
 - **Notificação de entrada/saída**: aviso visual na tela e som discreto
   (se o som estiver ligado no aparelho) quando um novo membro entra
   ou sai. Reconexão automática rápida não gera aviso repetido.
+
+## Correção — vários jogadores na mesa (20/12/2026)
+
+- **Presença e token de todos os jogadores**: corrigido o bug em que, do
+  segundo jogador em diante, o token não nascia na mesa e o rodapé travava
+  em "mestre + 1 player". A causa era a identidade do jogador ficar salva
+  no navegador e ser a mesma em todas as abas do mesmo aparelho — o novo
+  jogador sobrescrevia o anterior na presença e assumia o token dele.
+  Agora cada tela/aba tem identidade própria ao abrir: mestre + vários
+  jogadores aparecem todos no rodapé, cada um com seu token na mesa,
+  sincronizado para todas as telas.
+- **Sem duplicar**: recarregar a página ou reconectar com o mesmo nome de
+  personagem assume o token existente e não duplica a pessoa no rodapé.
+  Sair remove da lista; voltar recoloca.
+- **Heartbeat de presença**: jogador online avisa o mestre a cada poucos
+  segundos e o mestre devolve a lista completa, então todas as telas
+  convergem para quem está de fato na sala.
