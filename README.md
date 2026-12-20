@@ -247,3 +247,25 @@ primeira cena jogável.
   trazer para frente/enviar para trás, duplicar e remover, sempre na
   camada **abaixo dos tokens** e só o mestre move. Assets já colocados
   em salas salvas ganham a arte nova automaticamente.
+
+## Consistência e segurança (20/12/2026)
+
+Auditoria aplicada sem mudar o jeito de jogar:
+
+- Sala trancada não envia a cena para quem ainda não foi aceito; quem já
+  estava dentro não é expulso ao trancar.
+- Identidade do jogador fica amarrada à conexão no primeiro hello:
+  mensagem forjada em nome de outro jogador é ignorada, e escrita na sala
+  só depois do hello aceito.
+- Rolagem secreta do mestre não entra mais no registro público.
+- Dado de jogador, com o mestre online, quem rola é o mestre hospedeiro.
+- Estado importado/salvo/antigo é conferido e limitado antes de entrar
+  (tamanhos, listas, imagens, campos), com migração das salas antigas.
+- Turno público remapeado quando há token escondido na iniciativa;
+  anotações do mestre, tokens/assets escondidos e ids de conexão não
+  são enviados aos jogadores.
+- Limites honestos: sem conta/senha, quem tem o código/link pode tentar
+  entrar com qualquer nome (inclusive de outro personagem) se o mestre
+  estiver offline ou a sala destrancada — tranque a sala com a mesa
+  completa. Fichas de tokens visíveis são legíveis pelos jogadores
+  (somente leitura), então segredo vai nas anotações do mestre.
