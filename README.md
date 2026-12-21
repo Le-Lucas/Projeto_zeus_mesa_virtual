@@ -4,12 +4,18 @@ Mesa virtual enxuta do universo Zeus, sistema Storyteller, identidade
 vermelho/preto do Terminal da Cúpula. Protótipo para teste e veredito
 de Leandro, agora com sala online entre aparelhos.
 
+> Atualização de 21/12/2026: refinamento visual aprovado aplicado na
+> entrada, no painel, nas abas e nos popups — fonte de leitura (mono só
+> em código e números), escrita curta em caixa normal, campos neutros,
+> um botão vermelho principal por tela e brilho reservado para turno,
+> ataque e morte. Nenhuma funcionalidade mudou.
+>
 > Atualização de 21/12/2026: entrada limpa. No convite, só nome do
-> personagem, código da sala e **ENTRAR COMO JOGADOR**; textos
+> personagem, código da sala e **Entrar como jogador**; textos
 > explicativos removidos. A **Conta Zeus** continua com login, cadastro
 > e recuperação de senha, recolhida num item discreto no fim da tela.
 >
-> Correção de 20/12/2026: o botão CRIAR SALA NOVA criava a sala, mas a
+> Correção de 20/12/2026: o botão Criar sala nova criava a sala, mas a
 > tela de entrada não saía da frente (o CSS anulava o `hidden`). Corrigido
 > e testado nos fluxos criar como Mestre e entrar por código como Jogador.
 > Use este zip novo, não o anterior.
@@ -30,7 +36,7 @@ de Leandro, agora com sala online entre aparelhos.
 ## Como testar
 
 1. **Mestre:** abra a página da mesa, digite seu nome, deixe **Sala
-   online** marcada, escolha **Mestre** e toque **CRIAR SALA NOVA**.
+   online** marcada, escolha **Mestre** e toque **Criar sala nova**.
    A cena abre pronta na Baixa Luz com Glorya, Adão e um Drone Argus.
    Mantenha essa tela aberta: ela hospeda a sala.
 2. Toque **Copiar convite** e mande o link para o jogador. O convite
@@ -38,7 +44,7 @@ de Leandro, agora com sala online entre aparelhos.
    mestre nesse caminho. Links antigos `#sala/CODIGO` também viraram
    convite de jogador.
 3. **Jogador, em outro aparelho:** abra o convite, digite o nome do
-   personagem e toque **ENTRAR COMO JOGADOR**. O código vem travado
+   personagem e toque **Entrar como jogador**. O código vem travado
    pelo link e a sala online já vem ligada.
 4. No topo, o mestre vê “online · aguardando jogador” e depois
    “online · 1 jogador”; o jogador vê “online · conectado ao mestre”.
@@ -320,7 +326,7 @@ Auditoria aplicada sem mudar o jeito de jogar:
 
 - **Convite somente jogador**: o botão **Copiar convite** gera link
   `#convite/CODIGO`. Quem abre vê o selo **🎭 CONVITE DE JOGADOR**, o
-  código travado e só o botão **ENTRAR COMO JOGADOR** — sem seletor de
+  código travado e só o botão **Entrar como jogador** — sem seletor de
   papel, sem criar sala e sem opção de mestre. Links antigos
   `#sala/CODIGO` continuam funcionando, mas também entram só como
   jogador. Criar sala como mestre continua só pela tela inicial, sem
