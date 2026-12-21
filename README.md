@@ -4,6 +4,11 @@ Mesa virtual enxuta do universo Zeus, sistema Storyteller, identidade
 vermelho/preto do Terminal da Cúpula. Protótipo para teste e veredito
 de Leandro, agora com sala online entre aparelhos.
 
+> Atualização de 21/12/2026: entrada limpa. No convite, só nome do
+> personagem, código da sala e **ENTRAR COMO JOGADOR**; textos
+> explicativos removidos. A **Conta Zeus** continua com login, cadastro
+> e recuperação de senha, recolhida num item discreto no fim da tela.
+>
 > Correção de 20/12/2026: o botão CRIAR SALA NOVA criava a sala, mas a
 > tela de entrada não saía da frente (o CSS anulava o `hidden`). Corrigido
 > e testado nos fluxos criar como Mestre e entrar por código como Jogador.
