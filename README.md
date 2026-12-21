@@ -293,3 +293,18 @@ Auditoria aplicada sem mudar o jeito de jogar:
   seis sucessos, **FALHA** ou **💀 FALHA CRÍTICA**. A rolagem secreta
   continua só para o mestre: sem flutuante público e sem registro
   público.
+
+## Indicações de combate e morte (20/12/2026)
+
+- **Seta de ataque**: na barra lateral, toque **⚔️ Atacar**, depois no
+  atacante e no alvo. Uma seta vermelha animada, com pulso no alvo,
+  mostra para toda a mesa quem ataca quem. O jogador só marca ataque do
+  token dele; o mestre marca ataque de qualquer peça. O ataque entra no
+  registro público e nas anotações do mestre.
+- As setas ficam durante a rodada e **limpam sozinhas ao fim dela**,
+  quando a ordem volta ao primeiro. O mestre também pode limpar na hora
+  pelo botão **🏹 Setas** da barra lateral ou na aba Iniciativa.
+  Seta limpa não volta por estado velho de um jogador.
+- **Vitalidade zerada**: o token fica ofuscado em cinza, com **💀**
+  grande sobre o retrato e nome ainda legível. Curar acima de zero
+  restaura o token automaticamente, sincronizado para todos.
