@@ -28,11 +28,13 @@ de Leandro, agora com sala online entre aparelhos.
    online** marcada, escolha **Mestre** e toque **CRIAR SALA NOVA**.
    A cena abre pronta na Baixa Luz com Glorya, Adão e um Drone Argus.
    Mantenha essa tela aberta: ela hospeda a sala.
-2. Toque **Copiar link** e mande o link para o jogador (ou passe o
-   código de 8 caracteres da sala).
-3. **Jogador, em outro aparelho:** abra o link, digite o nome do
-   personagem, deixe **Sala online** marcada, escolha **Jogador** e
-   toque **ENTRAR NA SALA**. O código já vem preenchido pelo link.
+2. Toque **Copiar convite** e mande o link para o jogador. O convite
+   (`#convite/CODIGO`) entra **somente como jogador** — não há opção de
+   mestre nesse caminho. Links antigos `#sala/CODIGO` também viraram
+   convite de jogador.
+3. **Jogador, em outro aparelho:** abra o convite, digite o nome do
+   personagem e toque **ENTRAR COMO JOGADOR**. O código vem travado
+   pelo link e a sala online já vem ligada.
 4. No topo, o mestre vê “online · aguardando jogador” e depois
    “online · 1 jogador”; o jogador vê “online · conectado ao mestre”.
    Mover token, rolar dado, névoa, desenho e passar turno sincronizam.
@@ -41,8 +43,8 @@ de Leandro, agora com sala online entre aparelhos.
 
 ## O que já funciona
 
-- Sala por código/link (`#sala/CODIGO`), sem cadastro; papéis mestre/jogador;
-  mestre pode trancar a sala.
+- Sala por código/link de convite (`#convite/CODIGO`, entra só como
+  jogador), sem cadastro; papéis mestre/jogador; mestre pode trancar a sala.
 - Mapa com grade opcional (tamanho ajustável), encaixe na grade, zoom
   (pinça, roda e botões) e arrastar o fundo. Mapas prontos: Baixa Luz,
   Alta Cúpula e Setor 7/Biolab, ou imagem própria do mestre.
@@ -308,3 +310,24 @@ Auditoria aplicada sem mudar o jeito de jogar:
 - **Vitalidade zerada**: o token fica ofuscado em cinza, com **💀**
   grande sobre o retrato e nome ainda legível. Curar acima de zero
   restaura o token automaticamente, sincronizado para todos.
+
+## Convite blindado e popups Zeus (20/12/2026)
+
+- **Convite somente jogador**: o botão **Copiar convite** gera link
+  `#convite/CODIGO`. Quem abre vê o selo **🎭 CONVITE DE JOGADOR**, o
+  código travado e só o botão **ENTRAR COMO JOGADOR** — sem seletor de
+  papel, sem criar sala e sem opção de mestre. Links antigos
+  `#sala/CODIGO` continuam funcionando, mas também entram só como
+  jogador. Criar sala como mestre continua só pela tela inicial, sem
+  convite.
+- **Blindagem no hospedeiro**: o convite carrega papel jogador na
+  conexão, e o mestre que hospeda recusa e fecha conexão que tente se
+  apresentar como mestre pelo convite (sem enviar a cena, sem criar
+  token e sem entrar na presença). Depois de aceito como jogador,
+  mensagem reivindicando mestre também é ignorada.
+- **Popups personalizados**: todos os avisos da mesa usam modal próprio
+  no vermelho/preto do Terminal da Cúpula, substituindo
+  `alert`/`confirm`/`prompt` do navegador — entrada recusada, sala
+  trancada, imagem inválida, criação incompleta, editar registro do
+  mestre e copiar o convite quando a área de transferência falha.
+  Funciona no celular, com fila de avisos, foco, Enter/Esc e toque fora.
