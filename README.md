@@ -332,12 +332,18 @@ Auditoria aplicada sem mudar o jeito de jogar:
   mestre e copiar o convite quando a área de transferência falha.
   Funciona no celular, com fila de avisos, foco, Enter/Esc e toque fora.
 
-## Conta Zeus / Firebase opcional (20/12/2026)
+## Conta Zeus / Firebase ativo (20/12/2026)
 
-- Camada Firebase em **modo reserva**: sem a configuração do projeto do
-  Leandro colada em `ZEUS_FIREBASE_CONFIG` (no `index.html`), nenhum SDK
-  é baixado e a mesa funciona exatamente como antes — sem conta, local/
-  abas e PeerJS com o mestre hospedando.
+- Projeto Firebase do Leandro **`zeus-mesa-virtual`** ligado em
+  `ZEUS_FIREBASE_CONFIG` (no `index.html`; configuração é identificador
+  público, não é senha). Conta continua **opcional para jogar**: sem
+  login, a mesa funciona como antes — local/abas e PeerJS com o mestre
+  hospedando.
+- Testado de verdade em 20/12/2026 com conta descartável (apagada depois):
+  cadastro, login, perfil privado, salvar/carregar sala pública e
+  documento privado do mestre, e acesso negado sem login a perfil, sala
+  e privado. Authentication e-mail/senha, Firestore e regras estavam
+  ativos/publicados no console.
 - Tela **Conta Zeus** na entrada (vermelho/preto): cadastro com
   **e-mail (ID único) + senha + data de nascimento**, idade mínima 13,
   sem CPF; entrar, esqueci minha senha e sair. Data de nascimento fica
