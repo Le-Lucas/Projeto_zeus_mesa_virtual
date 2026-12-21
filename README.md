@@ -4,6 +4,17 @@ Mesa virtual enxuta do universo Zeus, sistema Storyteller, identidade
 vermelho/preto do Terminal da Cúpula. Protótipo para teste e veredito
 de Leandro, agora com sala online entre aparelhos.
 
+> Atualização de 21/12/2026: **uma mesa, três portas**. Ao criar sala
+> (e ao entrar na conta), abre o modal de sistema: **TPK — Blood
+> Combat** (Eldanya grimdark, criação guiada com trava de pontos,
+> HP/Estamina/MP/RD/CD calculados e dados d20 de teste, ataque e dano
+> com custos debitados), **Projeto Zeus** (como estava) e **sala
+> própria** (atributos, recursos e motor genérico de dados definidos
+> pelo mestre: expressão como 2d6+3, d20 + bônus ou pool de sucessos).
+> Conta, convite só de jogador, tokens, assets, turnos e segurança são
+> os mesmos nos três sistemas; quem entra por convite recebe o sistema
+> da sala do mestre.
+>
 > Atualização de 21/12/2026: refinamento visual aprovado aplicado na
 > entrada, no painel, nas abas e nos popups — fonte de leitura (mono só
 > em código e números), escrita curta em caixa normal, campos neutros,
