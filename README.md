@@ -331,3 +331,22 @@ Auditoria aplicada sem mudar o jeito de jogar:
   trancada, imagem inválida, criação incompleta, editar registro do
   mestre e copiar o convite quando a área de transferência falha.
   Funciona no celular, com fila de avisos, foco, Enter/Esc e toque fora.
+
+## Conta Zeus / Firebase opcional (20/12/2026)
+
+- Camada Firebase em **modo reserva**: sem a configuração do projeto do
+  Leandro colada em `ZEUS_FIREBASE_CONFIG` (no `index.html`), nenhum SDK
+  é baixado e a mesa funciona exatamente como antes — sem conta, local/
+  abas e PeerJS com o mestre hospedando.
+- Tela **Conta Zeus** na entrada (vermelho/preto): cadastro com
+  **e-mail (ID único) + senha + data de nascimento**, idade mínima 13,
+  sem CPF; entrar, esqueci minha senha e sair. Data de nascimento fica
+  no perfil privado (`users/{uid}`), só a própria conta lê, nunca
+  aparece na mesa. Sessão salva no aparelho.
+- Aba Cena → **Salvar sala na conta / Carregar da conta** (só mestre,
+  logado): documento público `rooms/{codigo}` separado do privado
+  `rooms/{codigo}/private/gm` (anotações e escondidos). Ao vivo
+  continua PeerJS neste passo.
+- Guia para o Leandro criar o projeto e as regras prontas:
+  `../firebase-conceito/GUIA-CRIAR-PROJETO-FIREBASE.md` e
+  `../firebase-conceito/firestore.rules`.
