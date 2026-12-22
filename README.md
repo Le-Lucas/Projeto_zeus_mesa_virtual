@@ -15,6 +15,12 @@ de Leandro, agora com sala online entre aparelhos.
 > os mesmos nos três sistemas; quem entra por convite recebe o sistema
 > da sala do mestre.
 >
+> Correção de 22/12/2026: **abas de volta no celular**. Sem o bloco
+> de turno no topo, a barra de abas ficava atrás do cabeçalho; agora o
+> painel abre acima dele, com Cena, Ficha, Dados, Iniciativa, Registro
+> e Mestre sempre visíveis e tocáveis (duas fileiras de três no
+> celular). Ficha inteira e turno na aba Dados continuam como aprovado.
+>
 > Atualização de 22/12/2026: **painel sem poluição**. O bloco de
 > turno saiu do topo fixo do painel (onde cortava a ficha em todas as
 > abas) e foi para dentro da aba **Dados**, junto da rolagem:
