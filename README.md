@@ -12,8 +12,9 @@ de Leandro, agora com sala online entre aparelhos.
 > Sucessos extras do ataque somam dados de dano; o que sobrar do
 > Vigor vira dano proposto na Vitalidade, só entrando ao confirmar
 > (ou direto, se o mestre escolheu esse modo — mas nunca antes do
-> Vigor). Arma, dano (d10) e absorção ficam na ficha Zeus. TPK e
-> sala própria não mudaram.
+> Vigor). **1 no dano e no Vigor não anula sucesso** (ataque, defesa
+> e parada comum seguem a configuração da sala). Arma, dano (d10) e
+> absorção ficam na ficha Zeus. TPK e sala própria não mudaram.
 >
 > Atualização de 22/12/2026: **dado 3D rolando no tabuleiro**. Ao
 > rolar, o poliedro de verdade (d20 no TPK, d10 no Zeus, dado da
