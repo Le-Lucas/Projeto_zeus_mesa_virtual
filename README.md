@@ -4,6 +4,17 @@ Mesa virtual enxuta do universo Zeus, sistema Storyteller, identidade
 vermelho/preto do Terminal da Cúpula. Protótipo para teste e veredito
 de Leandro, agora com sala online entre aparelhos.
 
+> Atualização de 22/12/2026: **Zeus, dano contra o Vigor**. No target
+> Storyteller são três batidas na mesma cena, sem menu novo: ataque,
+> defesa na tela do defensor e, se passar, a chamada **Rolar dano ×
+> Vigor** — um clique e os dados de dano da arma caem no tabuleiro,
+> seguidos dos dados de Vigor (+ absorção de armadura da ficha).
+> Sucessos extras do ataque somam dados de dano; o que sobrar do
+> Vigor vira dano proposto na Vitalidade, só entrando ao confirmar
+> (ou direto, se o mestre escolheu esse modo — mas nunca antes do
+> Vigor). Arma, dano (d10) e absorção ficam na ficha Zeus. TPK e
+> sala própria não mudaram.
+>
 > Atualização de 22/12/2026: **dado 3D rolando no tabuleiro**. Ao
 > rolar, o poliedro de verdade (d20 no TPK, d10 no Zeus, dado da
 > expressão na sala própria) é lançado de uma borda do mapa, quica
