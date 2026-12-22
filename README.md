@@ -4,6 +4,15 @@ Mesa virtual enxuta do universo Zeus, sistema Storyteller, identidade
 vermelho/preto do Terminal da Cúpula. Protótipo para teste e veredito
 de Leandro, agora com sala online entre aparelhos.
 
+> Atualização de 22/12/2026: **dado 3D rolando no tabuleiro**. Ao
+> rolar, o poliedro de verdade (d20 no TPK, d10 no Zeus, dado da
+> expressão na sala própria) é lançado de uma borda do mapa, quica
+> nas bordas, colide com os outros dados, perde velocidade pelo
+> atrito e pousa na face do valor rolado, com sombra e número em
+> cada face. A trajetória é a mesma em todas as telas (semente
+> enviada junto da rolagem pública); a secreta continua só na tela
+> do mestre. Nenhum cálculo mudou.
+>
 > Atualização de 21/12/2026: **uma mesa, três portas**. Ao criar sala
 > (e ao entrar na conta), abre o modal de sistema: **TPK — Blood
 > Combat** (Eldanya grimdark, criação guiada com trava de pontos,
