@@ -15,6 +15,22 @@ de Leandro, agora com sala online entre aparelhos.
 > os mesmos nos três sistemas; quem entra por convite recebe o sistema
 > da sala do mestre.
 >
+> Atualização de 22/12/2026: **assets de Eldanya** na sala TPK, em
+> biblioteca separada da Zeus (36 peças ilustradas vista de cima,
+> grimdark/pergaminho sombrio, embutidas no arquivo). **Monstros**
+> (goblin, orc, esqueleto, zumbi, lobo sombrio, aranha gigante, ogro,
+> cultista, cavaleiro morto-vivo, dragão jovem, vampiro e verme
+> carniçal) nascem como **tokens NPC do mestre**, com HP, iniciativa,
+> seta de ataque e caveira ao zerar. **Armas** (espada, alfange,
+> machado, arco, besta, cajado e escudo sagrado), **itens** (poção,
+> baú, pergaminho, chave, tocha, corda e moedas), **cenário** (porta
+> de masmorra, mesa de taverna, barril, fogueira, altar, sarcófago,
+> árvore morta, grade de cela e estátua) e **armadilha** são peças
+> arrastáveis abaixo dos tokens. Arrastar da biblioteca ou tocar para
+> colocar no centro; só o mestre coloca e move, jogador não move nem
+> por mensagem forjada. Sala Zeus continua só com os 27 assets Zeus;
+> sala própria enxerga as duas bibliotecas.
+>
 > Atualização de 21/12/2026: refinamento visual aprovado aplicado na
 > entrada, no painel, nas abas e nos popups — fonte de leitura (mono só
 > em código e números), escrita curta em caixa normal, campos neutros,
