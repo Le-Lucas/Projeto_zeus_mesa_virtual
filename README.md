@@ -15,6 +15,14 @@ de Leandro, agora com sala online entre aparelhos.
 > os mesmos nos três sistemas; quem entra por convite recebe o sistema
 > da sala do mestre.
 >
+> Atualização de 22/12/2026: **painel sem poluição**. O bloco de
+> turno saiu do topo fixo do painel (onde cortava a ficha em todas as
+> abas) e foi para dentro da aba **Dados**, junto da rolagem:
+> passar/voltar turno, iniciar e encerrar combate ficam ali. A aba
+> **Ficha** mostra só a ficha completa, com a altura toda do painel
+> para rolar. Vale nos três sistemas (TPK, Zeus e sala própria);
+> nenhuma regra ou permissão mudou.
+>
 > Correção de 22/12/2026: **cenas de Eldanya no TPK**. A sala TPK
 > abria com os fundos da Cidade Cinza só renomeados; agora tem quatro
 > cenas próprias vista de cima, grimdark: **Masmorra** (cena inicial),
