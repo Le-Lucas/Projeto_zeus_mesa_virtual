@@ -15,6 +15,16 @@ de Leandro, agora com sala online entre aparelhos.
 > os mesmos nos três sistemas; quem entra por convite recebe o sistema
 > da sala do mestre.
 >
+> Correção de 22/12/2026: **cenas de Eldanya no TPK**. A sala TPK
+> abria com os fundos da Cidade Cinza só renomeados; agora tem quatro
+> cenas próprias vista de cima, grimdark: **Masmorra** (cena inicial),
+> **Taverna**, **Floresta morta e cemitério** e **Castelo em ruínas**,
+> cada uma com seu clima sonoro (goteira, lareira, vento e corujas,
+> vento e brasas). Sala Zeus continua só com Baixa Luz, Alta Cúpula e
+> Setor 7/Biolab; sala própria enxerga as duas bibliotecas de cenas.
+> Sala TPK salva com cena Zeus migra sozinha para a Masmorra ao abrir;
+> fundo próprio enviado pelo mestre não é tocado.
+>
 > Atualização de 22/12/2026: **assets de Eldanya** na sala TPK, em
 > biblioteca separada da Zeus (36 peças ilustradas vista de cima,
 > grimdark/pergaminho sombrio, embutidas no arquivo). **Monstros**
@@ -84,8 +94,11 @@ de Leandro, agora com sala online entre aparelhos.
 - Sala por código/link de convite (`#convite/CODIGO`, entra só como
   jogador), sem cadastro; papéis mestre/jogador; mestre pode trancar a sala.
 - Mapa com grade opcional (tamanho ajustável), encaixe na grade, zoom
-  (pinça, roda e botões) e arrastar o fundo. Mapas prontos: Baixa Luz,
-  Alta Cúpula e Setor 7/Biolab, ou imagem própria do mestre.
+  (pinça, roda e botões) e arrastar o fundo. Mapas prontos por sistema:
+  Zeus tem Baixa Luz, Alta Cúpula e Setor 7/Biolab; TPK tem Eldanya —
+  Masmorra, Taverna, Floresta morta e cemitério e Castelo em ruínas;
+  sala própria vê os dois conjuntos. Imagem própria do mestre sempre
+  pode ser usada.
 - Tokens arrastáveis com mouse e toque, retrato, nome e barra de
   vitalidade; token escondido do jogador (só mestre vê, semitransparente).
 - Personagens prontos com artes do TCG: Adão, Glorya, Dra. Moryah,
@@ -143,9 +156,11 @@ primeira cena jogável.
   separados). Nada toca sozinho ao abrir: cada pessoa liga no seu
   aparelho. O som é gerado no navegador (WebAudio), sem arquivos e sem
   internet.
-  - Ambiente por mapa/cena: Baixa Luz (chuva e rua), Alta Cúpula
-    (salão e máquinas) e Setor 7 (laboratório e tanques). O mestre pode
-    fixar o clima na aba Cena; trocar de mapa troca o ambiente.
+  - Ambiente por mapa/cena: no Zeus, Baixa Luz (chuva e rua), Alta
+    Cúpula (salão e máquinas) e Setor 7 (laboratório e tanques); no
+    TPK, Masmorra (goteira e pedra), Taverna (lareira), Floresta morta
+    (vento e corujas) e Castelo em ruínas (vento e brasas). O mestre
+    pode fixar o clima na aba Cena; trocar de mapa troca o ambiente.
   - Efeitos: dados rolando e resultado (sucesso/falha/falha crítica),
     ping, dano, cura, uso de equipamento, iniciativa e próximo turno.
     Nas abas sincronizadas do mesmo aparelho o efeito também toca na
