@@ -438,3 +438,22 @@ Auditoria aplicada sem mudar o jeito de jogar:
 - CD do Caminho do Ladino (Assassino/Espião) usa INT, conforme a V3.1.
 - Acuidade exige o talento: com arma leve, ataque corpo a corpo usa DES; dano segue FOR.
 - Campo próprio de Técnicas de Classe para Bárbaro, Guerreiro e Ladino, com orçamento por nível na criação guiada.
+
+## Dado virtual rolando na tela (22/12/2026)
+
+- Ao rolar, o dado cai e gira em 3D sobre o tabuleiro e pousa no valor
+  real da rolagem, com legenda de quem rolou e o resultado. Painel,
+  flutuante do token e som de sucesso/falha revelam ao pousar.
+- Forma por tipo de dado: d20 no TPK (teste e ataque; dano com o dado da
+  arma), d10 na parada do Zeus, e o dado da expressão na sala própria
+  (d4/d6/d8/d10/d12/d20; outros viram círculo). Tema por sistema:
+  Zeus vermelho/preto, TPK pergaminho/dourado, sala própria azulado.
+- Rolagem pública anima em todas as telas com o mesmo valor final
+  (mestre hospedeiro rola e transmite o resultado). Rolagem secreta
+  anima só na tela do mestre, com cadeado na legenda, e não é enviada
+  aos jogadores.
+- Rolar iniciativa dos tokens também anima os dados, na tela do mestre
+  e dos jogadores (tokens escondidos não entram na animação pública).
+- Nenhum cálculo mudou: a animação é só apresentação do valor já rolado.
+  Paradas grandes mostram até 20 dados na tela (+N); o painel e o
+  registro continuam com todos os valores.
