@@ -432,3 +432,9 @@ Auditoria aplicada sem mudar o jeito de jogar:
 - Guia para o Leandro criar o projeto e as regras prontas:
   `../firebase-conceito/GUIA-CRIAR-PROJETO-FIREBASE.md` e
   `../firebase-conceito/firestore.rules`.
+
+## Correção de cálculos TPK (22/12/2026)
+
+- CD do Caminho do Ladino (Assassino/Espião) usa INT, conforme a V3.1.
+- Acuidade exige o talento: com arma leve, ataque corpo a corpo usa DES; dano segue FOR.
+- Campo próprio de Técnicas de Classe para Bárbaro, Guerreiro e Ladino, com orçamento por nível na criação guiada.
