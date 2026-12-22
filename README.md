@@ -15,6 +15,15 @@ de Leandro, agora com sala online entre aparelhos.
 > os mesmos nos três sistemas; quem entra por convite recebe o sistema
 > da sala do mestre.
 >
+> Correção de 22/12/2026: **botão Passar turno funcionando**. O toque
+> no botão da barra de iniciativa subia para o tabuleiro, que capturava
+> o ponteiro para arrastar o mapa e o clique nunca chegava ao botão;
+> agora botões sobre o mapa (passar turno, zoom, ordem) recebem o
+> toque. O jogador na vez passa o turno por pedido validado pelo
+> mestre hospedeiro (fora da vez ou pedido duplicado é recusado), e a
+> vez é reconhecida também pelo token dele, mesmo com o nome do
+> personagem diferente do nome de entrada.
+>
 > Correção de 22/12/2026: **abas de volta no celular**. Sem o bloco
 > de turno no topo, a barra de abas ficava atrás do cabeçalho; agora o
 > painel abre acima dele, com Cena, Ficha, Dados, Iniciativa, Registro
