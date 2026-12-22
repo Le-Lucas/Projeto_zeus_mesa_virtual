@@ -466,3 +466,43 @@ Auditoria aplicada sem mudar o jeito de jogar:
 - Nenhum cálculo mudou: a animação é só apresentação do valor já rolado.
   Paradas grandes mostram até 20 dados na tela (+N); o painel e o
   registro continuam com todos os valores.
+
+## Target: rolagem contra rolagem (22/12/2026)
+
+- A ferramenta ⚔️ Atacar agora **trava o alvo**: seta + mira no token e
+  caixa "Target" na aba Dados. Jogador só trava a partir do próprio
+  token; mestre, de qualquer peça; alvo escondido não é oferecido ao
+  jogador. Tocar em outro alvo antes de rolar troca a trava.
+- **Não é acerto automático contra número parado**: o atacante rola
+  (d20 + Aptidão no TPK, parada de d10 no Zeus, expressão na sala
+  própria) **sem veredito**, e o defensor responde na tela dele com a
+  chamada "Rolar defesa" sobre o tabuleiro. NPC: o mestre rola a
+  defesa. Defensor ausente/desconectado: o mestre rola por ele ou
+  cancela — a mesa nunca fica travada esperando.
+- TPK: defesa é Reflexos (ou Fortitude/Vontade), com bloquear/esquivar
+  de escudo (leve +1/−1, pesado +2/−2) e extra situacional −2..+2.
+  Empate é do defensor. 20 natural no ataque acerta direto (crítico);
+  20 natural na defesa evita e oferece **revide** (nova disputa
+  invertida, sem gerar outro revide); 20×20 compara os totais; 1
+  natural no ataque é falha crítica. Passou: dano da arma − RD da
+  ficha do alvo, conta aberta, HP antes → depois.
+- Zeus: parada de ataque × parada de defesa (esquivar/bloquear/aparar/
+  mental); sucessos da defesa cancelam os do ataque e os que sobram
+  viram dano proposto na Vitalidade. Sala própria: total × total,
+  margem vira dano proposto no primeiro recurso da ficha.
+- **Dano só entra ao confirmar** (padrão), com valor ajustável e
+  cancelar sem tocar na ficha. O mestre pode trocar o modo para
+  **aplicar direto** após a disputa ou **só seta** (manual, como
+  antes), cancelar a disputa a qualquer tempo e **desfazer o último
+  dano**. Depois de aplicar, barra cai, flutuante sobre o alvo,
+  registro completo e o alvo segue travado para o segundo ataque
+  (que pede nova defesa).
+- Fila: uma disputa por defensor; o segundo ataque contra o mesmo
+  alvo só rola quando a disputa anterior fecha. Rolagem secreta do
+  mestre continua secreta: disputa secreta/escondida não é enviada
+  aos jogadores.
+- O mestre hospedeiro valida dono, fase e fila de cada pedido;
+  trava, ataque, defesa ou dano forjados no cliente são recusados.
+- Ponto de restauração anterior a este recurso:
+  `ponto-restauracao-2026-12-22-1816-antes-target/` (versão do dado
+  3D com física). Backup imediato em `backup-target-rolagem-contra/`.
