@@ -518,3 +518,29 @@ Auditoria aplicada sem mudar o jeito de jogar:
 - Ponto de restauração anterior a este recurso:
   `ponto-restauracao-2026-12-22-1816-antes-target/` (versão do dado
   3D com física). Backup imediato em `backup-target-rolagem-contra/`.
+
+## Sistema de sons (22/12/2026)
+
+- Nova aba **Sons**, só do mestre: ambientes em loop com troca suave
+  (fade), efeitos disparados para a tela de todos e **Parar todos**.
+- Ambientes: os 7 das cenas (Baixa Luz, Alta Cúpula, Setor 7,
+  Masmorra, Taverna, Floresta morta, Castelo em ruínas) + **Chuva** e
+  **Vento**, além de automático pelo mapa e sem ambiente. O ambiente
+  vive no estado da sala: quem entra atrasado já ouve o clima atual.
+- Efeitos: Espada, Arco, Tiro, Impacto, Magia, Trovão, Porta, Sino,
+  Rugido, Passos, Vidro, Alarme, Drone, Explosão, Cura e Armadilha.
+  Só o mestre dispara; jogador não manda som para a tela dos outros.
+- Volume do mestre é o **teto da mesa**, separado para ambiente e
+  efeitos. Cada jogador liga, ajusta e muta no próprio aparelho
+  (Cena → Som da mesa) e pode desligar ambiente ou efeitos só para
+  ele. Volume final = teto do mestre × volume do jogador.
+- Biblioteca leve gerada localmente (sem YouTube e sem biblioteca de
+  terceiros): 9 ambientes de 16s em loop + 16 efeitos, MP3 mono
+  embutido no próprio `index.html` (~770 KB de áudio), porque a
+  publicação só aceita arquivos de texto — assim funciona nos dois
+  endereços e no zip, sem pasta externa. Sons automáticos (dado,
+  sucesso/falha, dano, turno) continuam como estavam; se um arquivo
+  não decodificar, o ambiente sintetizado antigo entra de reserva.
+- Upload de sons próprios do mestre fica para a fase 2, como aprovado.
+  Backup anterior em `backup-sons/`; gerador e teste em `sons/`
+  (`gerar-sons.py`, `teste-sons.js`, 30/30).
