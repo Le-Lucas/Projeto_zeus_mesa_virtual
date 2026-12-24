@@ -4,6 +4,13 @@ Mesa virtual enxuta do universo Zeus, sistema Storyteller, identidade
 vermelho/preto do Terminal da Cúpula. Protótipo para teste e veredito
 de Leandro, agora com sala online entre aparelhos.
 
+> Atualização de 24/12/2026: **efeito na tela inicial**. Partículas
+> vermelhas subindo, scanlines, ruído leve e glow vermelho no logo,
+> título e botão principal, adaptados do CSS enviado por Leandro só
+> à tela de entrada — layout e fluxo aprovados intactos, sem
+> biblioteca externa, animação para ao entrar na sala e respeita
+> movimento reduzido do aparelho.
+>
 > Atualização de 22/12/2026: **Zeus, dano contra o Vigor**. No target
 > Storyteller são três batidas na mesma cena, sem menu novo: ataque,
 > defesa na tela do defensor e, se passar, a chamada **Rolar dano ×
